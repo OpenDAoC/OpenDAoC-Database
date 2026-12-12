@@ -3202,7 +3202,7 @@ REPLACE INTO `mobxloottemplate` (`MobName`, `LootTemplateName`, `DropCount`, `La
 	('hrimthursa icetouch', 'hrimthursa icetouch', 1, '2022-01-02 00:00:00', 'TUSC28'),
 	('Icelord Skuf', 'Icelord Skuf', 2, '2022-01-02 00:00:00', 'TUSC29'),
 	('Council Hord', 'Council Hord', 2, '2022-01-02 00:00:00', 'TUSC3'),
-	('Jailer Vifil', 'Jailer Vifil', 3, '2022-01-02 00:00:00', 'TUSC30'),
+	('Jailer Vifil', 'Jailor Vifil', 3, '2022-01-02 00:00:00', 'TUSC30'),
 	('King Tuscar', 'King Tuscar', 8, '2022-01-02 00:00:00', 'TUSC31'),
 	('Torst', 'Torst', 2, '2022-01-02 00:00:00', 'TUSC32'),
 	('Council Otrygg', 'Council Otrygg', 2, '2022-01-02 00:00:00', 'TUSC4'),
